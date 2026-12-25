@@ -1,0 +1,6 @@
+<figure class="fig">
+<svg viewBox="0 0 400 140" role="img" aria-label="{% if page.lang == 'ko' %}왼쪽은 남색 테두리가 있는 노란 사각형, 오른쪽은 모서리가 둥근 주황색 사각형{% else %}On the left, a gold rectangle with a navy border. On the right, a tomato-colored rectangle with rounded corners{% endif %}">
+<rect x="20" y="20" width="160" height="100" fill="gold" stroke="navy" stroke-width="4"/>
+<rect x="220" y="20" width="160" height="100" rx="24" fill="tomato"/>
+</svg>
+</figure>

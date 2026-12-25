@@ -237,9 +237,32 @@ html:not(.js) .needs-js { display: none; }
 .prose blockquote > * + * { margin-top: .75em; }
 .prose .note, .prose .warning { padding: 1rem 1.25rem; border: 0; border-radius: .5rem; background: var(--surface); color: var(--text); font-size: .9375rem; line-height: 1.7; }
 .prose .warning { background: color-mix(in srgb, var(--hot) 11%, var(--bg)); }
+.prose :is(.note, .warning) :is(pre, code) { background: var(--bg); }
 
 .prose img { display: block; margin-inline: auto; border-radius: .375rem; }
 .prose p > img + em, .prose .caption { display: block; margin-top: .625rem; color: var(--muted); font-size: .875rem; font-style: normal; line-height: 1.55; text-align: center; }
+
+/* 본문 그림: _includes/fig/*.svg. viewBox 폭을 480 안팎으로 그리면 휴대폰에서도 글자가 읽힌다. */
+.prose .fig { margin-block: 2.25rem; }
+.fig svg { display: block; width: 100%; max-width: 33rem; height: auto; margin-inline: auto; overflow: visible; }
+.fig text { fill: var(--text); font: 500 15px var(--sans); }
+.fig .mono { font: 500 14px var(--mono); }
+.fig .sm { font-size: 13px; }
+.fig .dim { fill: var(--muted); }
+.fig .mid { text-anchor: middle; }
+.fig .end { text-anchor: end; }
+.fig .box { fill: var(--surface); stroke: var(--line-strong); stroke-width: 1.25; }
+.fig .box.on { fill: var(--accent-soft); stroke: var(--accent); }
+.fig .box.hot { fill: color-mix(in srgb, var(--hot) 14%, var(--bg)); stroke: var(--hot); }
+.fig .ln { fill: none; stroke: var(--line-strong); stroke-width: 1.5; }
+.fig .ln.on { stroke: var(--accent); stroke-width: 2; }
+.fig .ln.hot { stroke: var(--hot); stroke-width: 2; }
+.fig .dash { stroke-dasharray: 4 4; }
+.fig .grid { stroke: var(--line); stroke-width: 1; }
+.fig .dot { fill: var(--line-strong); }
+.fig .dot.on, .fig text.on { fill: var(--accent); }
+.fig .dot.hot, .fig text.hot { fill: var(--hot); }
+.fig .area { fill: var(--accent-soft); }
 
 .table-wrap { overflow-x: auto; }
 .prose table { min-width: 100%; border-collapse: collapse; font-size: .9375rem; line-height: 1.6; }
@@ -250,6 +273,7 @@ html:not(.js) .needs-js { display: none; }
 code, kbd, pre { font-family: var(--mono); font-variant-ligatures: none; }
 .prose :not(pre) > code { padding: .125em .35em; border-radius: .25rem; background: var(--surface); font-size: .875em; overflow-wrap: anywhere; }
 .prose a > code { color: inherit; }
+.prose :is(td, th) code { overflow-wrap: break-word; }
 .prose kbd { padding: .1em .4em; border: 1px solid var(--line-strong); border-bottom-width: 2px; border-radius: .25rem; font-size: .8125em; }
 .prose pre { padding: 1.125rem 1.25rem; border-radius: .5rem; background: var(--surface); font-size: .84375rem; line-height: 1.7; overflow-x: auto; tab-size: 4; word-break: normal; overflow-wrap: normal; }
 .code { position: relative; }

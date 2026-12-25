@@ -1,0 +1,8 @@
+<figure class="fig">
+<svg viewBox="0 0 400 156" role="img" aria-label="{% if page.lang == 'ko' %}위 코드가 그린 가로 막대그래프. A 30, B 80, C 45, D 60{% else %}Horizontal bar chart drawn by the code above. A 30, B 80, C 45, D 60{% endif %}">
+<g transform="translate(24 0)"><rect class="dot on" width="135" height="32"/><text x="-16" y="21">A</text></g>
+<g transform="translate(24 40)"><rect class="dot on" width="360" height="32"/><text x="-16" y="21">B</text></g>
+<g transform="translate(24 80)"><rect class="dot on" width="202.5" height="32"/><text x="-16" y="21">C</text></g>
+<g transform="translate(24 120)"><rect class="dot on" width="270" height="32"/><text x="-16" y="21">D</text></g>
+</svg>
+</figure>
