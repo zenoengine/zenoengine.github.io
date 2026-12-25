@@ -27,7 +27,7 @@ cd $HOME\Malmo-0.21.0-Windows-64bit\scripts
 .\malmo_install.ps1
 ```
 
-첫 줄은 내려받은 스크립트를 실행할 수 있게 허락하는 명령이다. 설치가 끝나면 되돌려 두는 것이 안전하다.
+첫 줄은 내려받은 스크립트를 실행할 수 있게 허락하는 명령이다. 설치가 끝나면 다시 좁혀 두는 것이 안전하다.
 
 ```powershell
 Set-ExecutionPolicy -Scope CurrentUser RemoteSigned

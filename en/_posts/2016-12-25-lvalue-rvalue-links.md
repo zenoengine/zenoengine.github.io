@@ -11,7 +11,7 @@ original: https://zenoahn.tistory.com/35
 I only knew lvalue and rvalue as the left and right side of the equals sign. I wondered if that was really true, so I looked it up. I found an article that explains it very well, so I'm noting it here.
 
 - Korean translation: [About lvalues and rvalues](https://jeremyko.blogspot.com/2012/08/lvalue-rvalue.html)
-- Original: [The Notion of Lvalues and Rvalues](https://www.codeproject.com/articles/313469/the-notion-of-lvalues-and-rvalues)
+- Original: [The Notion of Lvalues and Rvalues](https://web.archive.org/web/2024/https://www.codeproject.com/articles/313469/the-notion-of-lvalues-and-rvalues) (CodeProject has closed, so this goes to the Web Archive)
 
 ## What left and right don't explain
 

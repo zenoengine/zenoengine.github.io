@@ -11,7 +11,7 @@ original: https://zenoahn.tistory.com/35
 lvalue와 rvalue를 단순히 등호의 왼쪽(left), 오른쪽(right)으로만 알고 있다가, 정말 맞나 싶어 찾아봤습니다. 굉장히 잘 설명해 놓은 글이 있어 기록합니다.
 
 - 한글 번역: [lvalue와 rvalue에 대하여](https://jeremyko.blogspot.com/2012/08/lvalue-rvalue.html)
-- 원문: [The Notion of Lvalues and Rvalues](https://www.codeproject.com/articles/313469/the-notion-of-lvalues-and-rvalues)
+- 원문: [The Notion of Lvalues and Rvalues](https://web.archive.org/web/2024/https://www.codeproject.com/articles/313469/the-notion-of-lvalues-and-rvalues) (CodeProject가 문을 닫아 웹 보관소로 연결합니다)
 
 ## 왼쪽, 오른쪽으로는 설명되지 않는 것
 

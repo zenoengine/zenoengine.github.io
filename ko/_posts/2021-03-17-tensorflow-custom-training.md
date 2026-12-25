@@ -33,7 +33,7 @@ print((t @ tf.transpose(t)).numpy())    # [[14. 32.] [32. 77.]]
 NumPy와 서로 자유롭게 바꿀 수 있다. `t.numpy()`는 배열을, `tf.constant(array)`는 텐서를 만든다. 다른 점은 이렇다.
 
 - NumPy의 기본은 64비트, 텐서플로는 32비트다. 배열에서 텐서를 만들 때는 `dtype=tf.float32`를 붙이는 것이 좋다.
-- `t.T`는 같은 데이터를 다르게 보는 것이지만 `tf.transpose(t)`는 새 텐서를 만든다.
+- NumPy의 `t.T`는 같은 데이터를 다르게 보는 것이지만 `tf.transpose(t)`는 새 텐서를 만든다.
 - `sum`과 `mean`이 `tf.reduce_sum`, `tf.reduce_mean`이다. GPU에서는 더하는 순서가 보장되지 않아 결과가 아주 조금 달라질 수 있다.
 
 **자료형은 자동으로 바뀌지 않는다.** 몰래 바뀌면 느려져도 알아채기 어려워서, 아예 오류를 낸다.

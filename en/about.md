@@ -4,7 +4,7 @@ lang: en
 ref: about
 permalink: /en/about/
 redirect_from: /about_en/
-description: About this blog
+description: About this blog, where I write down what I learn while building software, and the older blog it grew from.
 ---
 
 This is zenoengine's development blog: notes on what I learned, and where I got stuck, while building software. It is mostly about C++, Unreal Engine, graphics and machine learning.
