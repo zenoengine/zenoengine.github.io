@@ -1,0 +1,6 @@
+---
+layout: null
+lang: ko
+permalink: /feed.xml
+---
+{% include feed.xml %}

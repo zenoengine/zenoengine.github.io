@@ -1,0 +1,23 @@
+{%- assign tags_url = t.home | append: "tags/" -%}
+{%- assign about_url = t.home | append: "about/" -%}
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="{{ t.home | relative_url }}"{% if page.ref == "home" %} aria-current="page"{% endif %}>{% include mark.html %}<span>zenoengine</span></a>
+    <nav aria-label="{{ t.nav }}">
+      <a href="{{ tags_url | relative_url }}"{% if page.ref == "tags" %} aria-current="page"{% endif %}>{{ t.tags }}</a>
+      <a href="{{ about_url | relative_url }}"{% if page.ref == "about" %} aria-current="page"{% endif %}>{{ t.about }}</a>
+    </nav>
+    <div class="tools">
+      <button class="icon needs-js" type="button" data-open-search aria-label="{{ t.search }}" title="{{ t.search }} (/)">
+        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="8.75" cy="8.75" r="5.25"/><path d="m12.75 12.75 4 4"/></svg>
+      </button>
+      <button class="icon needs-js wide-only" type="button" data-toggle-theme aria-label="{{ t.theme }}" title="{{ t.theme }}">
+        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="6.25"/><path class="fill" d="M10 3.75a6.25 6.25 0 0 1 0 12.5z"/></svg>
+      </button>
+      <a class="lang" href="{% if alt %}{{ alt.url | relative_url }}{% else %}{{ o.home | relative_url }}{% endif %}" lang="{{ t.other }}" hreflang="{{ t.other }}"><span class="full">{{ o.label }}</span><abbr title="{{ o.label }}">{{ o.short }}</abbr></a>
+    </div>
+  </div>
+  {%- if page.layout == "post" %}
+  <div class="progress" aria-hidden="true"></div>
+  {%- endif %}
+</header>

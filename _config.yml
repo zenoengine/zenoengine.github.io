@@ -1,24 +1,39 @@
-title:              zenoengine's blog
-tagline:            zenoengine
-description:        zenoengine's blog
-url:                http://zenoengine.github.io
-
+# ── 사이트 정보 ──────────────────────────────────────────────
+title: zenoengine's blog
 author:
-  name:             zenoengine
-  url:
-  email:
+  name: zenoengine
+  github: https://github.com/zenoengine
+url: https://zenoengine.github.io
+baseurl: ""
+timezone: Asia/Seoul
+lang: ko                  # 기본 언어. 화면 문구는 _data/i18n.yml 에 있다.
 
-# GitHub Pages / Jekyll configuration
-baseurl:            ''
-permalink:          /:title/
-paginate:           5
-paginate-path:      "/page:lang/page:num/"
-defaults:
-  -
-    scope:
-      path:         ''
-    values:
-      layout:       post
+# ── 외부 서비스 ──────────────────────────────────────────────
+# 비워 두면 해당 스크립트를 아예 넣지 않는다.
+disqus: zenoengine        # Disqus shortname
+google_analytics:         # GA4 측정 ID (예: G-XXXXXXXXXX)
 
+# ── Jekyll ───────────────────────────────────────────────────
+theme: null               # GitHub Pages 가 기본 테마(primer)를 섞지 않게 한다
+permalink: /:title/
 plugins:
-    - jekyll-feed
+  - jekyll-redirect-from
+redirect_from:
+  json: false
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: page }
+  - scope: { path: "ko/_posts" }
+    values: { layout: post, lang: ko, permalink: "/:title/" }
+  - scope: { path: "en/_posts" }
+    values: { layout: post, lang: en, permalink: "/en/:title/" }
+  - scope: { path: "en" }
+    values: { lang: en }
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE.md
+  - README.md
+  - vendor

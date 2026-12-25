@@ -1,0 +1,8 @@
+<dialog class="search" aria-label="{{ t.search }}" data-index="{{ t.home | append: 'search.json' | relative_url }}" data-none="{{ t.search_none }}" data-error="{{ t.search_error }}">
+  <form method="dialog">
+    <input type="search" name="q" placeholder="{{ t.search_hint }}" aria-label="{{ t.search_hint }}" autocomplete="off" spellcheck="false">
+    <button type="submit" value="close">{{ t.close }}</button>
+  </form>
+  <p class="status" role="status"></p>
+  <ol class="results"></ol>
+</dialog>

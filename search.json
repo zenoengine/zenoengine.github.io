@@ -1,0 +1,6 @@
+---
+layout: null
+lang: ko
+permalink: /search.json
+---
+{% include search.json %}

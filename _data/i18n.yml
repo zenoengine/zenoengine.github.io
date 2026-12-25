@@ -1,0 +1,67 @@
+# 화면 문구. 키는 두 언어가 같아야 한다.
+ko:
+  label: 한국어
+  short: KO
+  locale: ko_KR
+  home: /
+  other: en
+  date: "%Y년 %-m월 %-d일"
+  description: 개발하면서 배운 것을 기록합니다.
+  skip: 본문으로 건너뛰기
+  nav: 주 메뉴
+  tags: 태그
+  about: 소개
+  feed: RSS
+  search: 검색
+  search_hint: 제목, 태그, 본문에서 찾기
+  search_none: 일치하는 글이 없습니다.
+  search_error: 검색 색인을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.
+  close: 닫기
+  theme: 밝은 화면/어두운 화면 전환
+  theme_short: 화면 밝기
+  minutes: "%d분 분량"
+  updated: 고침
+  translation: 영어로 읽기
+  toc: 목차
+  copy: 복사
+  copied: 복사됨
+  original: 이 글은 예전 블로그에 썼던 글을 옮기면서 다듬고 보완한 것입니다.
+  original_link: 원문 보기
+  newer: 다음 글
+  older: 이전 글
+  related: 함께 볼 글
+  comments: 댓글
+  comments_noscript: 댓글을 보려면 JavaScript를 켜 주세요.
+en:
+  label: English
+  short: EN
+  locale: en_US
+  home: /en/
+  other: ko
+  date: "%B %-d, %Y"
+  description: Notes on what I learn while building software.
+  skip: Skip to content
+  nav: Main
+  tags: Tags
+  about: About
+  feed: RSS
+  search: Search
+  search_hint: Search titles, tags and text
+  search_none: No posts match.
+  search_error: The search index could not be loaded. Please try again in a moment.
+  close: Close
+  theme: Switch between light and dark
+  theme_short: Light/dark
+  minutes: "%d min read"
+  updated: Updated
+  translation: Read in Korean
+  toc: Contents
+  copy: Copy
+  copied: Copied
+  original: This is a revised translation of a post from my previous blog, written in Korean.
+  original_link: Read the original
+  newer: Next
+  older: Previous
+  related: Related posts
+  comments: Comments
+  comments_noscript: Enable JavaScript to see the comments.

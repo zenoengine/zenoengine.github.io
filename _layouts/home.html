@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign posts = site.posts | where: "lang", page.lang -%}
+{%- assign years = posts | group_by_exp: "p", "p.date | date: '%Y'" -%}
+<div class="wrap">
+  <header class="intro">
+    <h1>{{ t.description }}</h1>
+    {{ content }}
+  </header>
+  <div class="zeno-rule" aria-hidden="true"></div>
+  {%- for year in years %}
+  <section class="year" aria-labelledby="y{{ year.name }}">
+    <h2 id="y{{ year.name }}">{{ year.name }}</h2>
+    <ol class="rows">
+      {%- for p in year.items %}
+      {% include post-row.html post=p %}
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+</div>

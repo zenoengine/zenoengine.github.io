@@ -1,0 +1,44 @@
+{%- comment -%}
+  글 머리말의 플래그로 필요한 글에서만 불러오는 라이브러리.
+    math: true         수식 (MathJax)
+    interactive: true  코드 에디터 (CodeMirror)
+    shader: true       에디터에 GLSL 문법 추가 (interactive 와 함께)
+    threejs: true      three.js + dat.gui + stats
+    chartjs: true      Chart.js
+{%- endcomment -%}
+{%- if page.math %}
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };</script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js" async></script>
+{%- endif -%}
+{%- assign js = "/public/js" | relative_url -%}
+{%- assign css = "/public/css" | relative_url -%}
+{%- if page.interactive %}
+  <link rel="stylesheet" href="{{ css }}/codemirror/codemirror.css">
+  <link rel="stylesheet" href="{{ css }}/codemirror/addon/foldgutter.css">
+  <link rel="stylesheet" href="{{ css }}/codemirror/monokai.css">
+  <link rel="stylesheet" href="{{ css }}/codemirror/preview.css">
+  <script src="{{ js }}/codemirror/codemirror.js"></script>
+  <script src="{{ js }}/codemirror/mode/javascript.js"></script>
+  <script src="{{ js }}/codemirror/addon/selection/mark-selection.js"></script>
+  <script src="{{ js }}/codemirror/addon/fold/foldcode.js"></script>
+  <script src="{{ js }}/codemirror/addon/fold/foldgutter.js"></script>
+  <script src="{{ js }}/codemirror/addon/fold/brace-fold.js"></script>
+  <script src="{{ js }}/codemirror/addon/fold/comment-fold.js"></script>
+  <script src="{{ js }}/codemirror/addon/fold/indent-fold.js"></script>
+  <script src="{{ js }}/codemirror/addon/fold/markdown-fold.js"></script>
+  <script src="{{ js }}/codemirror/addon/fold/xml-fold.js"></script>
+  <script src="{{ js }}/interactive/codeeditor.js"></script>
+  <script src="{{ js }}/interactive/mouse.js"></script>
+{%- endif -%}
+{%- if page.shader %}
+  <script src="{{ js }}/codemirror/clike.js"></script>
+{%- endif -%}
+{%- if page.threejs %}
+  <script src="{{ js }}/threejs/three.min.js"></script>
+  <script src="{{ js }}/threejs/dat.gui.min.js"></script>
+  <script src="{{ js }}/threejs/stats.min.js"></script>
+{%- endif -%}
+{%- if page.chartjs %}
+  <script src="{{ js }}/chartjs/Chart.bundle.min.js"></script>
+  <script src="{{ js }}/chartjs/utils.js"></script>
+{%- endif -%}

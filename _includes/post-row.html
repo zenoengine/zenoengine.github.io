@@ -1,0 +1,10 @@
+{%- assign p = include.post -%}
+<li class="row">
+  <time datetime="{{ p.date | date: '%Y-%m-%d' }}">{% if include.year %}{{ p.date | date: "%Y.%m.%d" }}{% else %}{{ p.date | date: "%m.%d" }}{% endif %}</time>
+  <div>
+    <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+    {%- if p.description %}
+    <p>{{ p.description }}</p>
+    {%- endif %}
+  </div>
+</li>

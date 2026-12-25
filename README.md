@@ -1,15 +1,72 @@
-GitHub Pages Template
-=====================
+# zenoengine.github.io
 
-Follow [instructions](<http://www.texts.io/support/0017/>) to publish your blog
-on GitHub Pages.
+[zenoengine.github.io](https://zenoengine.github.io)의 소스입니다. GitHub Pages가 `master` 브랜치를 Jekyll로 빌드해 그대로 배포합니다.
 
-![](<https://f.cloud.github.com/assets/98681/1825266/be03f014-71b0-11e3-9539-876e61530e24.png>)
+## 로컬에서 보기
 
-This template is based on [Lanyon](<https://github.com/poole/lanyon>) and
-[Poole](<http://getpoole.com>).
+Ruby 3.0 이상과 Bundler가 필요합니다.
 
-License
--------
+```bash
+bundle install
+bundle exec jekyll serve --livereload
+```
 
-Open sourced under the [MIT license](<LICENSE.md>).
+<http://localhost:4000>에서 확인합니다.
+
+## 글 쓰기
+
+한국어 글은 `ko/_posts/`, 영어 글은 `en/_posts/`에 **같은 파일 이름**으로 둡니다. 파일 이름이 주소가 됩니다.
+
+| 파일 | 주소 |
+| --- | --- |
+| `ko/_posts/2026-01-31-my-post.md` | `/my-post/` |
+| `en/_posts/2026-01-31-my-post.md` | `/en/my-post/` |
+
+```yaml
+---
+title: 글 제목
+description: 목록, 검색 결과, 공유 카드에 나오는 한두 문장
+date: 2026-01-31
+tags: [unity, graphics]
+ref: my-post
+---
+```
+
+| 항목 | 설명 |
+| --- | --- |
+| `ref` | 두 언어의 글을 잇는 이름. 같은 값을 쓰면 서로의 번역본으로 연결됩니다. 한 언어로만 써도 됩니다. |
+| `tags` | 영어 소문자로 씁니다. 화면에 보일 이름은 `_data/tags.yml`에서 언어별로 정합니다. |
+| `updated` | (선택) 고친 날짜 |
+| `image` | (선택) 공유 카드에 쓸 그림 주소 |
+| `original` | (선택) 옮겨 온 글의 원문 주소 |
+| `redirect_from` | (선택) 예전 주소. 접속하면 이 글로 보냅니다. |
+| `math` | (선택) `true`면 수식(MathJax)을 불러옵니다. |
+| `interactive`, `shader`, `threejs`, `chartjs` | (선택) `_includes/libs.html` 참고 |
+
+그림은 `images/<글 이름>/`에 넣습니다. 크기를 적어 두면 로딩 중에 본문이 밀리지 않습니다.
+
+```markdown
+![그림이 보이지 않을 때 대신 읽을 설명](/images/my-post/result.png){: width="1280" height="720"}
+*그림 아래에 나올 설명*
+
+> 참고 상자
+{: .note}
+
+> 경고 상자
+{: .warning}
+```
+
+## 구조
+
+| 위치 | 내용 |
+| --- | --- |
+| `_config.yml` | 사이트 정보, Disqus와 Google Analytics(GA4) ID |
+| `_data/i18n.yml` | 화면 문구 (한국어, 영어) |
+| `_data/tags.yml` | 태그 표시 이름 |
+| `_layouts/`, `_includes/` | 화면 틀 |
+| `public/css/site.css`, `public/js/site.js` | 디자인과 동작. 색은 `site.css` 맨 위 토큰에서 바꿉니다. |
+| `public/fonts/` | 자체 호스팅 웹폰트와 라이선스(OFL) |
+
+## 라이선스
+
+코드는 [MIT](LICENSE.md)입니다. [Lanyon](https://github.com/poole/lanyon) 테마에서 출발했고, 목차는 [jekyll-toc](https://github.com/allejo/jekyll-toc)를 씁니다.

@@ -1,0 +1,10 @@
+<footer class="site-foot">
+  <div class="wrap">
+    <p>© {{ site.time | date: "%Y" }} {{ site.author.name }}</p>
+    <ul>
+      <li class="needs-js narrow-only"><button type="button" data-toggle-theme>{{ t.theme_short }}</button></li>
+      <li><a href="{{ site.author.github }}">GitHub</a></li>
+      <li><a href="{{ t.home | append: 'feed.xml' | relative_url }}">{{ t.feed }}</a></li>
+    </ul>
+  </div>
+</footer>

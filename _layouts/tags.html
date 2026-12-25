@@ -1,0 +1,29 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign tags = site.tags | sort -%}
+<div class="wrap page">
+  <h1>{{ page.title }}</h1>
+  <ul class="tags tag-index">
+    {%- for tag in tags %}
+      {%- assign posts = tag[1] | where: "lang", page.lang -%}
+      {%- if posts.size > 0 %}
+    <li><a href="#{{ tag[0] | slugify }}">{% include tag-label.html tag=tag.first %}<span class="count">{{ posts.size }}</span></a></li>
+      {%- endif -%}
+    {%- endfor %}
+  </ul>
+  {%- for tag in tags -%}
+    {%- assign posts = tag[1] | where: "lang", page.lang -%}
+    {%- if posts.size > 0 %}
+  <section class="year" aria-labelledby="{{ tag[0] | slugify }}">
+    <h2 id="{{ tag[0] | slugify }}">{% include tag-label.html tag=tag.first %}</h2>
+    <ol class="rows">
+      {%- for p in posts %}
+      {% include post-row.html post=p year=true %}
+      {%- endfor %}
+    </ol>
+  </section>
+    {%- endif -%}
+  {%- endfor %}
+</div>
