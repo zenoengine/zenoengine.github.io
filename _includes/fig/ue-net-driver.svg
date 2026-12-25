@@ -1,0 +1,31 @@
+<figure class="fig">
+<svg viewBox="0 0 480 282" role="img" aria-label="{% if page.lang == 'ko' %}서버의 NetDriver는 클라이언트마다 NetConnection을 하나씩 갖고, 연결마다 제어 채널과 액터 채널이 있다. 클라이언트의 NetDriver에는 서버와의 연결 하나만 있다{% else %}The server NetDriver has one NetConnection per client, and each connection has a control channel and actor channels. The client NetDriver has a single connection to the server{% endif %}">
+<rect class="box" x="10" y="10" width="300" height="262" rx="6"/>
+<text x="24" y="34">{% if page.lang == 'ko' %}서버{% else %}Server{% endif %}</text>
+<rect class="box on" x="110" y="20" width="186" height="34" rx="6"/><text x="203" y="42" class="mid mono">UNetDriver</text>
+<rect class="box" x="24" y="86" width="132" height="172" rx="6"/>
+<text x="90" y="108" class="mid mono sm">UNetConnection</text>
+<text x="90" y="126" class="mid sm dim">{% if page.lang == 'ko' %}클라이언트 1{% else %}client 1{% endif %}</text>
+<rect class="box on" x="34" y="136" width="112" height="32" rx="6"/><text x="90" y="157" class="mid sm">Control</text>
+<rect class="box on" x="34" y="176" width="112" height="32" rx="6"/><text x="90" y="197" class="mid sm">Actor A</text>
+<rect class="box on" x="34" y="216" width="112" height="32" rx="6"/><text x="90" y="237" class="mid sm">Actor B</text>
+<path class="ln" d="M203 54L90 86"/>
+<rect class="box" x="164" y="86" width="132" height="172" rx="6"/>
+<text x="230" y="108" class="mid mono sm">UNetConnection</text>
+<text x="230" y="126" class="mid sm dim">{% if page.lang == 'ko' %}클라이언트 2{% else %}client 2{% endif %}</text>
+<rect class="box on" x="174" y="136" width="112" height="32" rx="6"/><text x="230" y="157" class="mid sm">Control</text>
+<rect class="box on" x="174" y="176" width="112" height="32" rx="6"/><text x="230" y="197" class="mid sm">Actor A</text>
+<rect class="box on" x="174" y="216" width="112" height="32" rx="6"/><text x="230" y="237" class="mid sm">Actor B</text>
+<path class="ln" d="M203 54L230 86"/>
+<rect class="box" x="340" y="10" width="130" height="262" rx="6"/>
+<text x="405" y="34" class="mid">{% if page.lang == 'ko' %}클라이언트 1{% else %}Client 1{% endif %}</text>
+<rect class="box on" x="350" y="46" width="110" height="30" rx="6"/><text x="405" y="66" class="mid mono sm">UNetDriver</text>
+<path class="ln" d="M405 76L405 86"/>
+<rect class="box" x="348" y="86" width="114" height="172" rx="6"/>
+<text x="405" y="108" class="mid mono sm">UNetConnection</text>
+<text x="405" y="126" class="mid sm dim">{% if page.lang == 'ko' %}서버{% else %}server{% endif %}</text>
+<rect class="box on" x="355" y="136" width="100" height="32" rx="6"/><text x="405" y="157" class="mid sm">Control</text>
+<rect class="box on" x="355" y="176" width="100" height="32" rx="6"/><text x="405" y="197" class="mid sm">Actor A</text>
+<rect class="box on" x="355" y="216" width="100" height="32" rx="6"/><text x="405" y="237" class="mid sm">Actor B</text>
+</svg>
+</figure>

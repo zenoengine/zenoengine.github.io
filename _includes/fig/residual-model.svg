@@ -1,0 +1,29 @@
+<figure class="fig">
+<svg viewBox="0 0 480 282" role="img" aria-label="{% if page.lang == 'ko' %}왼쪽은 전체 모델: Dense, 네 번 반복하는 ResidualBlock 1, ResidualBlock 2, Dense. 오른쪽은 ResidualBlock 안의 모습으로, 입력을 두 Dense 층의 출력에 더한다{% else %}Left: the whole model, Dense, ResidualBlock 1 repeated four times, ResidualBlock 2, Dense. Right: inside ResidualBlock, the input is added to the output of two Dense layers{% endif %}">
+<text x="100" y="272" class="mid sm dim">{% if page.lang == 'ko' %}입력{% else %}input{% endif %}</text>
+<path class="ln" d="M100 258L100 242"/><path class="dot" d="M100 236L96.1 244.1L103.9 244.1Z"/>
+<rect class="box" x="40" y="200" width="120" height="34" rx="6"/><text x="100" y="222" class="mid">Dense</text>
+<path class="ln" d="M100 200L100 186"/><path class="dot" d="M100 180L96.1 188.1L103.9 188.1Z"/>
+<rect class="box on" x="24" y="136" width="152" height="42" rx="6"/>
+<text x="100" y="162" class="mid sm">ResidualBlock 1</text>
+<path class="ln hot" d="M176 146H206V168H184"/>
+<path class="ln hot" d="M206 168L184 168"/><path class="dot hot" d="M178 168L186.1 171.9L186.1 164.1Z"/>
+<text x="214" y="162" class="sm hot">{% if page.lang == 'ko' %}4번 반복{% else %}4 times{% endif %}</text>
+<path class="ln" d="M100 136L100 122"/><path class="dot" d="M100 116L96.1 124.1L103.9 124.1Z"/>
+<rect class="box on" x="24" y="74" width="152" height="42" rx="6"/>
+<text x="100" y="100" class="mid sm">ResidualBlock 2</text>
+<path class="ln" d="M100 74L100 60"/><path class="dot" d="M100 54L96.1 62.1L103.9 62.1Z"/>
+<rect class="box" x="40" y="18" width="120" height="34" rx="6"/><text x="100" y="40" class="mid">Dense</text>
+<rect class="box on" x="306" y="28" width="166" height="222" rx="6"/>
+<text x="389" y="50" class="mid sm">ResidualBlock</text>
+<path class="ln" d="M410 272L410 220"/><path class="dot" d="M410 214L406.1 222.1L413.9 222.1Z"/>
+<rect class="box" x="362" y="178" width="96" height="34" rx="6"/><text x="410" y="200" class="mid">Dense</text>
+<path class="ln" d="M410 178L410 156"/><path class="dot" d="M410 150L406.1 158.1L413.9 158.1Z"/>
+<rect class="box" x="362" y="114" width="96" height="34" rx="6"/><text x="410" y="136" class="mid">Dense</text>
+<path class="ln" d="M410 114L410 104"/><path class="dot" d="M410 98L406.1 106.1L413.9 106.1Z"/>
+<rect class="box hot" x="394" y="66" width="32" height="30" rx="6"/><text x="410" y="86" class="mid">+</text>
+<path class="ln on" d="M410 232H332V81H384"/>
+<path class="ln on" d="M332 81L386 81"/><path class="dot on" d="M392 81L383.9 77.1L383.9 84.9Z"/>
+<path class="ln" d="M410 66L410 20"/><path class="dot" d="M410 14L406.1 22.1L413.9 22.1Z"/>
+</svg>
+</figure>

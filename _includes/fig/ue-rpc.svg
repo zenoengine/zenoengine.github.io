@@ -1,0 +1,21 @@
+<figure class="fig">
+<svg viewBox="0 0 480 196" role="img" aria-label="{% if page.lang == 'ko' %}RPC 세 종류의 방향. Server는 클라이언트가 불러 서버에서, Client는 서버가 불러 소유한 클라이언트에서, NetMulticast는 서버가 불러 모두에서 실행된다{% else %}Directions of the three RPC types. Server runs on the server when a client calls it, Client runs on the owning client when the server calls it, NetMulticast runs everywhere when the server calls it{% endif %}">
+<text x="80" y="18" class="mid mono sm">Server</text>
+<rect class="box" x="30" y="32" width="100" height="34" rx="6"/><text x="80" y="54" class="mid">{% if page.lang == 'ko' %}서버{% else %}Server{% endif %}</text>
+<rect class="box on" x="8" y="130" width="68" height="34" rx="6"/><text x="42" y="152" class="mid">C1</text>
+<rect class="box" x="84" y="130" width="68" height="34" rx="6"/><text x="118" y="152" class="mid">C2</text>
+<path class="ln hot" d="M44 128L65.8 73.6"/><path class="dot hot" d="M68 68L61.4 74.1L68.6 77.0Z"/>
+<text x="240" y="18" class="mid mono sm">Client</text>
+<rect class="box on" x="190" y="32" width="100" height="34" rx="6"/><text x="240" y="54" class="mid">{% if page.lang == 'ko' %}서버{% else %}Server{% endif %}</text>
+<rect class="box" x="168" y="130" width="68" height="34" rx="6"/><text x="202" y="152" class="mid">C1</text>
+<rect class="box" x="244" y="130" width="68" height="34" rx="6"/><text x="278" y="152" class="mid">C2</text>
+<path class="ln hot" d="M228 68L206.2 122.4"/><path class="dot hot" d="M204 128L210.6 121.9L203.4 119.0Z"/>
+<text x="400" y="18" class="mid mono sm">NetMulticast</text>
+<rect class="box on" x="350" y="32" width="100" height="34" rx="6"/><text x="400" y="54" class="mid">{% if page.lang == 'ko' %}서버{% else %}Server{% endif %}</text>
+<rect class="box" x="328" y="130" width="68" height="34" rx="6"/><text x="362" y="152" class="mid">C1</text>
+<rect class="box" x="404" y="130" width="68" height="34" rx="6"/><text x="438" y="152" class="mid">C2</text>
+<path class="ln hot" d="M388 68L366.2 122.4"/><path class="dot hot" d="M364 128L370.6 121.9L363.4 119.0Z"/>
+<path class="ln hot" d="M412 68L433.8 122.4"/><path class="dot hot" d="M436 128L436.6 119.0L429.4 121.9Z"/>
+<text x="240" y="190" class="mid sm dim">{% if page.lang == 'ko' %}C1, C2: 클라이언트{% else %}C1, C2: clients{% endif %}</text>
+</svg>
+</figure>

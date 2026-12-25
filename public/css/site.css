@@ -183,6 +183,8 @@ html:not(.js) .needs-js { display: none; }
 .tags { display: flex; flex-wrap: wrap; gap: .375rem .5rem; padding: 0; list-style: none; }
 .tags a { display: block; padding: .125rem .625rem; border-radius: 1rem; background: var(--accent-soft); color: var(--accent); font-size: .8125rem; text-decoration: none; }
 .tags a:hover { background: var(--accent); color: var(--bg); }
+.topics { margin-bottom: 2.5rem; }
+.tags .all { background: none; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 .tag-index a { padding: .25rem .875rem; font-size: .9375rem; }
 .count { margin-left: .4em; font-variant-numeric: tabular-nums; opacity: .75; }
 
@@ -239,7 +241,8 @@ html:not(.js) .needs-js { display: none; }
 .prose .warning { background: color-mix(in srgb, var(--hot) 11%, var(--bg)); }
 .prose :is(.note, .warning) :is(pre, code) { background: var(--bg); }
 
-.prose img { display: block; margin-inline: auto; border-radius: .375rem; }
+.prose mjx-container[display="true"] { max-width: 100%; margin-block: 1.25rem !important; padding-block: .25rem; overflow: auto hidden; }
+.prose :is(img, video) { display: block; margin-inline: auto; border-radius: .375rem; }
 .prose p > img + em, .prose .caption { display: block; margin-top: .625rem; color: var(--muted); font-size: .875rem; font-style: normal; line-height: 1.55; text-align: center; }
 
 /* 본문 그림: _includes/fig/*.svg. viewBox 폭을 480 안팎으로 그리면 휴대폰에서도 글자가 읽힌다. */

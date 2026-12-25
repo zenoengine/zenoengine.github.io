@@ -1,0 +1,21 @@
+<figure class="fig">
+<svg viewBox="0 0 480 172" role="img" aria-label="{% if page.lang == 'ko' %}TLU의 구조. 입력마다 가중치를 곱해 더한 다음 계단 함수를 거쳐 0이나 1을 낸다{% else %}A threshold logic unit. Inputs are multiplied by weights, summed and passed through a step function that outputs 0 or 1{% endif %}">
+<rect class="box" x="10" y="12" width="52" height="36" rx="18"/><text x="36" y="35" class="mid">x₁</text>
+<path class="ln" d="M62 30L180.3 72"/><path class="dot" d="M186 74L179.7 67.6L177.1 75.0Z"/>
+<text x="116" y="42" class="mid sm">w₁</text>
+<rect class="box" x="10" y="68" width="52" height="36" rx="18"/><text x="36" y="91" class="mid">x₂</text>
+<path class="ln" d="M62 86L180 86"/><path class="dot" d="M186 86L177.9 82.1L177.9 89.9Z"/>
+<text x="116" y="78" class="mid sm">w₂</text>
+<rect class="box" x="10" y="124" width="52" height="36" rx="18"/><text x="36" y="147" class="mid">x₃</text>
+<path class="ln" d="M62 142L180.3 100"/><path class="dot" d="M186 98L177.1 97.0L179.7 104.4Z"/>
+<text x="116" y="138" class="mid sm">w₃</text>
+<rect class="box on" x="188" y="54" width="84" height="64" rx="32"/><text x="230" y="91" class="mid">Σ</text>
+<text x="230" y="140" class="mid sm dim">{% if page.lang == 'ko' %}곱해서 더하기{% else %}weighted sum{% endif %}</text>
+<path class="ln" d="M272 86L306 86"/><path class="dot" d="M312 86L303.9 82.1L303.9 89.9Z"/>
+<rect class="box on" x="314" y="54" width="84" height="64" rx="6"/>
+<path class="ln hot" d="M328 104H356V68H384"/>
+<text x="356" y="140" class="mid sm dim">{% if page.lang == 'ko' %}계단 함수{% else %}step function{% endif %}</text>
+<path class="ln" d="M398 86L424 86"/><path class="dot" d="M430 86L421.9 82.1L421.9 89.9Z"/>
+<text x="436" y="91">0, 1</text>
+</svg>
+</figure>

@@ -1,0 +1,19 @@
+<figure class="fig">
+<svg viewBox="0 0 480 196" role="img" aria-label="{% if page.lang == 'ko' %}체인은 단계가 한 방향으로 이어지고, 그래프는 결과에 따라 갈라지거나 되돌아간다{% else %}A chain runs its steps in one direction. A graph can branch or go back depending on the result{% endif %}">
+<text x="20" y="22">{% if page.lang == 'ko' %}체인{% else %}Chain{% endif %}</text>
+<rect class="box on" x="20" y="34" width="124" height="34" rx="6"/><text x="82" y="56" class="mid">{% if page.lang == 'ko' %}검색{% else %}retrieve{% endif %}</text>
+<path class="ln" d="M144 51L168 51"/><path class="dot" d="M174 51L165.9 47.1L165.9 54.9Z"/>
+<rect class="box on" x="176" y="34" width="124" height="34" rx="6"/><text x="238" y="56" class="mid">{% if page.lang == 'ko' %}요약{% else %}summarize{% endif %}</text>
+<path class="ln" d="M300 51L324 51"/><path class="dot" d="M330 51L321.9 47.1L321.9 54.9Z"/>
+<rect class="box on" x="332" y="34" width="124" height="34" rx="6"/><text x="394" y="56" class="mid">{% if page.lang == 'ko' %}답변{% else %}answer{% endif %}</text>
+<text x="20" y="112">{% if page.lang == 'ko' %}그래프{% else %}Graph{% endif %}</text>
+<rect class="box on" x="20" y="126" width="124" height="34" rx="6"/><text x="82" y="148" class="mid">{% if page.lang == 'ko' %}모델{% else %}model{% endif %}</text>
+<path class="ln" d="M144 143L168 143"/><path class="dot" d="M174 143L165.9 139.1L165.9 146.9Z"/>
+<rect class="box on" x="176" y="126" width="124" height="34" rx="6"/><text x="238" y="148" class="mid">{% if page.lang == 'ko' %}도구 실행{% else %}run tool{% endif %}</text>
+<path class="ln hot" d="M238 160V182H82V170"/>
+<path class="ln hot" d="M82 182L82 168"/><path class="dot hot" d="M82 162L78.1 170.1L85.9 170.1Z"/>
+<path class="ln" d="M82 126V104H394V114"/>
+<path class="ln" d="M394 104L394 118"/><path class="dot" d="M394 124L397.9 115.9L390.1 115.9Z"/>
+<rect class="box" x="332" y="126" width="124" height="34" rx="6"/><text x="394" y="148" class="mid">{% if page.lang == 'ko' %}답변{% else %}answer{% endif %}</text>
+</svg>
+</figure>

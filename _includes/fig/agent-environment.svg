@@ -1,0 +1,13 @@
+<figure class="fig">
+<svg viewBox="0 0 480 190" role="img" aria-label="{% if page.lang == 'ko' %}에이전트가 행동을 하면 환경이 관찰과 보상을 돌려주는 순환{% else %}A loop: the agent sends an action and the environment returns an observation and a reward{% endif %}">
+<rect class="box on" x="160" y="14" width="160" height="46" rx="6"/><text x="240" y="42" class="mid">{% if page.lang == 'ko' %}에이전트{% else %}Agent{% endif %}</text>
+<rect class="box" x="160" y="130" width="160" height="46" rx="6"/><text x="240" y="158" class="mid">{% if page.lang == 'ko' %}환경{% else %}Environment{% endif %}</text>
+<path class="ln hot" d="M320 37H400V153H330"/>
+<path class="ln hot" d="M400 153L328 153"/><path class="dot hot" d="M322 153L330.1 156.9L330.1 149.1Z"/>
+<path class="ln on" d="M160 153H80V37"/>
+<path class="ln on" d="M80 37L152 37"/><path class="dot on" d="M158 37L149.9 33.1L149.9 40.9Z"/>
+<text x="410" y="98">{% if page.lang == 'ko' %}행동{% else %}action{% endif %}</text>
+<text x="70" y="90" class="end">{% if page.lang == 'ko' %}관찰{% else %}observation{% endif %}</text>
+<text x="70" y="110" class="end">{% if page.lang == 'ko' %}보상{% else %}reward{% endif %}</text>
+</svg>
+</figure>

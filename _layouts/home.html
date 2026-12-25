@@ -9,6 +9,22 @@ layout: default
     <h1>{{ t.description }}</h1>
     {{ content }}
   </header>
+  {%- capture ranked -%}
+    {%- for tag in site.tags -%}
+      {%- assign n = tag[1] | where: "lang", page.lang | size -%}
+      {%- if n > 2 -%}{{ n | plus: 1000 }}:{{ tag[0] }},{%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- assign ranked = ranked | split: "," | sort | reverse %}
+  <nav class="topics" aria-label="{{ t.topics }}">
+    <ul class="tags">
+      {%- for r in ranked limit: 12 %}
+        {%- assign key = r | split: ":" | last %}
+      <li><a href="{{ t.home | append: 'tags/' | relative_url }}#{{ key | slugify }}">{% include tag-label.html tag=key %}</a></li>
+      {%- endfor %}
+      <li><a class="all" href="{{ t.home | append: 'tags/' | relative_url }}">{{ t.all_tags }}</a></li>
+    </ul>
+  </nav>
   <div class="zeno-rule" aria-hidden="true"></div>
   {%- for year in years %}
   <section class="year" aria-labelledby="y{{ year.name }}">

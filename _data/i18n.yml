@@ -10,6 +10,8 @@ ko:
   skip: 본문으로 건너뛰기
   nav: 주 메뉴
   tags: 태그
+  topics: 주제
+  all_tags: 모든 태그
   about: 소개
   feed: RSS
   search: 검색
@@ -43,6 +45,8 @@ en:
   skip: Skip to content
   nav: Main
   tags: Tags
+  topics: Topics
+  all_tags: All tags
   about: About
   feed: RSS
   search: Search

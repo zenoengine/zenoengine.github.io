@@ -7,7 +7,7 @@ redirect_from: /about_en/
 description: About this blog
 ---
 
-This is zenoengine's development blog: notes on what I learned, and where I got stuck, while building software.
+This is zenoengine's development blog: notes on what I learned, and where I got stuck, while building software. It is mostly about C++, Unreal Engine, graphics and machine learning.
 
 - GitHub: [zenoengine](https://github.com/zenoengine)
 - Previous blog (Korean): [zenoahn.tistory.com](https://zenoahn.tistory.com/)

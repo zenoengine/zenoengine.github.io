@@ -1,0 +1,18 @@
+<figure class="fig">
+<svg viewBox="0 0 480 182" role="img" aria-label="{% if page.lang == 'ko' %}듀얼링 네트워크. 합성곱 층의 출력이 가치 V와 이득 A 두 갈래로 나뉘었다가 합쳐져 Q가 된다{% else %}Dueling network. The convolution output splits into value V and advantage A, which combine into Q{% endif %}">
+<rect class="box" x="4" y="70" width="72" height="44" rx="6"/><text x="40" y="97" class="mid">{% if page.lang == 'ko' %}화면{% else %}screen{% endif %}</text>
+<path class="ln" d="M76 92L90 92"/><path class="dot" d="M96 92L87.9 88.1L87.9 95.9Z"/>
+<rect class="box on" x="98" y="70" width="104" height="44" rx="6"/><text x="150" y="97" class="mid">{% if page.lang == 'ko' %}합성곱 층{% else %}conv layers{% endif %}</text>
+<path class="ln" d="M202 84L232 50.5"/><path class="dot" d="M236 46L227.7 49.4L233.5 54.6Z"/>
+<path class="ln" d="M202 100L232 133.5"/><path class="dot" d="M236 138L233.5 129.4L227.7 134.6Z"/>
+<rect class="box on" x="238" y="18" width="112" height="56" rx="6"/>
+<text x="294" y="42" class="mid">{% if page.lang == 'ko' %}가치 V{% else %}value V{% endif %}</text>
+<text x="294" y="62" class="mid sm dim">{% if page.lang == 'ko' %}1개{% else %}1 output{% endif %}</text>
+<rect class="box on" x="238" y="110" width="112" height="56" rx="6"/>
+<text x="294" y="134" class="mid">{% if page.lang == 'ko' %}이득 A{% else %}advantage A{% endif %}</text>
+<text x="294" y="154" class="mid sm dim">{% if page.lang == 'ko' %}행동마다 1개{% else %}one per action{% endif %}</text>
+<path class="ln" d="M350 46L387.4 78.1"/><path class="dot" d="M392 82L388.4 73.8L383.3 79.7Z"/>
+<path class="ln" d="M350 138L387.4 105.9"/><path class="dot" d="M392 102L383.3 104.3L388.4 110.2Z"/>
+<rect class="box hot" x="394" y="68" width="82" height="48" rx="6"/><text x="435" y="97" class="mid">Q</text>
+</svg>
+</figure>

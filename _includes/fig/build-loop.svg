@@ -1,0 +1,12 @@
+<figure class="fig">
+<svg viewBox="0 0 480 130" role="img" aria-label="{% if page.lang == 'ko' %}에이전트가 코드를 고치고 빌드를 요청하면 MSBuild가 실행되고, 오류가 있으면 다시 코드를 고친다{% else %}The agent edits code and asks for a build, MSBuild runs, and any errors send the agent back to editing{% endif %}">
+<rect class="box on" x="20" y="20" width="120" height="40" rx="6"/><text x="80" y="45" class="mid">{% if page.lang == 'ko' %}코드 수정{% else %}edit code{% endif %}</text>
+<rect class="box on" x="180" y="20" width="120" height="40" rx="6"/><text x="240" y="45" class="mid">{% if page.lang == 'ko' %}빌드 요청{% else %}ask for a build{% endif %}</text>
+<rect class="box on" x="340" y="20" width="120" height="40" rx="6"/><text x="400" y="45" class="mid">MSBuild</text>
+<path class="ln" d="M140 40L172 40"/><path class="dot" d="M178 40L169.9 36.1L169.9 43.9Z"/>
+<path class="ln" d="M300 40L332 40"/><path class="dot" d="M338 40L329.9 36.1L329.9 43.9Z"/>
+<path class="ln hot" d="M400 60V100H80V70"/>
+<path class="ln hot" d="M80 100L80 68"/><path class="dot hot" d="M80 62L76.1 70.1L83.9 70.1Z"/>
+<text x="240" y="120" class="mid sm">{% if page.lang == 'ko' %}오류가 있으면 메시지를 읽고 다시{% else %}on errors, read the messages and try again{% endif %}</text>
+</svg>
+</figure>

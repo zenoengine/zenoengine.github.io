@@ -77,15 +77,17 @@ layout: default
     </nav>
     {%- endif %}
 
-    {%- comment -%} 겹치는 태그가 많은 순서로 3개. 앞뒤 글은 이미 위에 있으니 뺀다 {%- endcomment -%}
+    {%- comment -%} 태그가 많이 겹치고(첫 태그는 두 배로 센다) 날짜가 가까운 순서로 3개. 앞뒤 글은 이미 위에 있으니 뺀다 {%- endcomment -%}
     {%- capture ranked -%}
       {%- for p in siblings -%}
         {%- if p.url == page.url or p.url == newer.url or p.url == older.url -%}{%- continue -%}{%- endif -%}
         {%- assign shared = 0 -%}
         {%- for tag in p.tags -%}
           {%- if page.tags contains tag -%}{%- assign shared = shared | plus: 1 -%}{%- endif -%}
+          {%- if tag == page.tags.first -%}{%- assign shared = shared | plus: 1 -%}{%- endif -%}
         {%- endfor -%}
-        {%- if shared > 0 -%}{{ shared | plus: 100 }}:{{ 9999 | minus: forloop.index0 }}:{{ forloop.index0 }},{%- endif -%}
+        {%- assign distance = forloop.index0 | minus: i | abs -%}
+        {%- if shared > 0 -%}{{ shared | plus: 100 }}:{{ 9999 | minus: distance }}:{{ forloop.index0 }},{%- endif -%}
       {%- endfor -%}
     {%- endcapture -%}
     {%- assign ranked = ranked | split: "," | sort | reverse -%}

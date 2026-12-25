@@ -1,0 +1,35 @@
+<figure class="fig">
+<svg viewBox="0 0 480 170" role="img" aria-label="{% if page.lang == 'ko' %}점수 12개의 상자 그림. 상자는 Q1 62.5에서 Q3 92까지이고 가운데 선은 Q2 85.5다. 수염은 최솟값 18과 최댓값 98까지 이어진다{% else %}Box plot of 12 scores. The box spans Q1 62.5 to Q3 92 with a line at Q2 85.5. Whiskers reach the minimum 18 and maximum 98{% endif %}">
+<path class="ln" d="M75.2 80L271 80"/>
+<path class="ln" d="M400.8 80L427.2 80"/>
+<path class="ln" d="M75.2 68L75.2 92"/>
+<path class="ln" d="M427.2 68L427.2 92"/>
+<rect class="box on" x="271" y="58" width="129.8" height="44" rx="0"/>
+<path class="ln hot" d="M372.2 58L372.2 102"/>
+<circle class="dot on" cx="75.2" cy="128" r="4"/>
+<circle class="dot on" cx="194" cy="128" r="4"/>
+<circle class="dot on" cx="238" cy="128" r="4"/>
+<circle class="dot on" cx="304" cy="128" r="4"/>
+<circle class="dot on" cx="330.4" cy="128" r="4"/>
+<circle class="dot on" cx="361.2" cy="128" r="4"/>
+<circle class="dot on" cx="383.2" cy="128" r="4"/>
+<circle class="dot on" cx="392" cy="128" r="4"/>
+<circle class="dot on" cx="400.8" cy="128" r="4"/>
+<circle class="dot on" cx="400.8" cy="120" r="4"/>
+<circle class="dot on" cx="414" cy="128" r="4"/>
+<circle class="dot on" cx="427.2" cy="128" r="4"/>
+<path class="ln" d="M40 142L436 142"/>
+<text x="84" y="160" class="mid sm dim">20</text>
+<text x="172" y="160" class="mid sm dim">40</text>
+<text x="260" y="160" class="mid sm dim">60</text>
+<text x="348" y="160" class="mid sm dim">80</text>
+<text x="436" y="160" class="mid sm dim">100</text>
+<text x="271" y="50" class="mid sm">Q1</text>
+<text x="372.2" y="50" class="mid sm hot">Q2</text>
+<text x="406.8" y="50" class="mid sm">Q3</text>
+<path class="ln" d="M271.0 30V22H400.8V30"/>
+<text x="335.9" y="16" class="mid sm">IQR = 29.5</text>
+<text x="75.2" y="60" class="mid sm dim">{% if page.lang == 'ko' %}최솟값{% else %}min{% endif %}</text>
+<text x="435.2" y="60" class="sm dim">{% if page.lang == 'ko' %}최댓값{% else %}max{% endif %}</text>
+</svg>
+</figure>

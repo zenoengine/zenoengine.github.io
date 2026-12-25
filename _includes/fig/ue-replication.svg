@@ -1,0 +1,16 @@
+<figure class="fig">
+<svg viewBox="0 0 480 222" role="img" aria-label="{% if page.lang == 'ko' %}서버에서 체력이 80으로 바뀌면 두 클라이언트의 값도 80으로 바뀐다{% else %}When Health changes to 80 on the server, both clients update to 80{% endif %}">
+<rect class="box on" x="150" y="10" width="180" height="72" rx="6"/>
+<text x="240" y="34" class="mid">{% if page.lang == 'ko' %}서버{% else %}Server{% endif %}</text>
+<text x="240" y="62" class="mid mono">Health = 80</text>
+<rect class="box" x="20" y="140" width="190" height="72" rx="6"/>
+<text x="115" y="164" class="mid">{% if page.lang == 'ko' %}클라이언트 1{% else %}Client 1{% endif %}</text>
+<text x="115" y="192" class="mid mono sm">Health: 100 → 80</text>
+<rect class="box" x="270" y="140" width="190" height="72" rx="6"/>
+<text x="365" y="164" class="mid">{% if page.lang == 'ko' %}클라이언트 2{% else %}Client 2{% endif %}</text>
+<text x="365" y="192" class="mid mono sm">Health: 100 → 80</text>
+<path class="ln on" d="M205 84L130 134.6"/><path class="dot on" d="M125 138L133.9 136.7L129.5 130.2Z"/>
+<path class="ln on" d="M275 84L350 134.6"/><path class="dot on" d="M355 138L350.5 130.2L346.1 136.7Z"/>
+<text x="240" y="122" class="mid sm dim">{% if page.lang == 'ko' %}바뀐 값만 보낸다{% else %}only changes{% endif %}</text>
+</svg>
+</figure>

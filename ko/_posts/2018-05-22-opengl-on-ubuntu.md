@@ -10,7 +10,7 @@ original: https://zenoahn.tistory.com/87
 
 우분투에서 OpenGL로 빨간 창을 띄우는 방법입니다. Ubuntu 24.04에서 확인했습니다.
 
-![배경이 빨간색으로 채워진 Simple example 창](/images/opengl-on-ubuntu/red-window.webp){: width="641" height="511"}
+![배경이 빨간색으로 채워진 OpenGL 창](/images/opengl-on-ubuntu/red-window.webp){: width="641" height="511"}
 
 ## 필요한 라이브러리
 
@@ -110,5 +110,5 @@ make && ./main
 
 ## 창이 뜨지 않는다면
 
-- `failed to create ...`가 나오면 그래픽 드라이버가 OpenGL 3.3을 지원하는지 확인합니다. `sudo apt install mesa-utils`를 설치하고 `glxinfo | grep "OpenGL version"`으로 볼 수 있습니다.
+- 창을 만들지 못했다는 오류(`Failed to create`)가 나오면 그래픽 드라이버가 OpenGL 3.3을 지원하는지 확인합니다. `sudo apt install mesa-utils`를 설치하고 `glxinfo | grep "OpenGL version"`으로 볼 수 있습니다.
 - `GLEW 초기화 실패`가 나오는데 Wayland를 쓰고 있다면, 로그인 화면에서 Xorg 세션을 고르거나 GLEW 대신 [glad](https://glad.dav1d.de/)를 씁니다.

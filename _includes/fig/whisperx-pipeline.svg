@@ -1,0 +1,137 @@
+<figure class="fig">
+<svg viewBox="0 0 480 296" role="img" aria-label="{% if page.lang == 'ko' %}WhisperX의 네 단계. 말하는 구간을 찾고, 30초 이내로 자르고 합치고, 한꺼번에 받아쓰고, 단어마다 시간을 맞춘다{% else %}The four steps of WhisperX: find speech, cut and merge into chunks of 30 seconds or less, transcribe them in a batch, and align each word{% endif %}">
+<text x="10" y="18" class="sm dim">{% if page.lang == 'ko' %}오디오{% else %}audio{% endif %}</text>
+<path class="ln" d="M12 42.4L12 45.6"/>
+<path class="ln" d="M16.2 42.5L16.2 45.5"/>
+<path class="ln on" d="M20.4 37.3L20.4 50.7"/>
+<path class="ln on" d="M24.6 37L24.6 51"/>
+<path class="ln on" d="M28.8 28L28.8 60"/>
+<path class="ln on" d="M33 29.2L33 58.8"/>
+<path class="ln on" d="M37.2 30L37.2 58"/>
+<path class="ln on" d="M41.4 34.3L41.4 53.7"/>
+<path class="ln on" d="M45.6 30.7L45.6 57.3"/>
+<path class="ln on" d="M49.8 30.7L49.8 57.3"/>
+<path class="ln on" d="M54 31L54 57"/>
+<path class="ln on" d="M58.2 36.1L58.2 51.9"/>
+<path class="ln on" d="M62.4 32.8L62.4 55.2"/>
+<path class="ln on" d="M66.6 33.3L66.6 54.7"/>
+<path class="ln on" d="M70.8 29.3L70.8 58.7"/>
+<path class="ln on" d="M75 26.1L75 61.9"/>
+<path class="ln on" d="M79.2 26.6L79.2 61.4"/>
+<path class="ln on" d="M83.4 31.5L83.4 56.5"/>
+<path class="ln on" d="M87.6 32.7L87.6 55.3"/>
+<path class="ln on" d="M91.8 34.8L91.8 53.2"/>
+<path class="ln on" d="M96 37.6L96 50.4"/>
+<path class="ln on" d="M100.2 37.7L100.2 50.3"/>
+<path class="ln on" d="M104.4 32.4L104.4 55.6"/>
+<path class="ln on" d="M108.6 34.2L108.6 53.8"/>
+<path class="ln" d="M112.8 43.1L112.8 44.9"/>
+<path class="ln" d="M117 42.5L117 45.5"/>
+<path class="ln" d="M121.2 42.9L121.2 45.1"/>
+<path class="ln" d="M125.4 42.9L125.4 45.1"/>
+<path class="ln" d="M129.6 43.2L129.6 44.8"/>
+<path class="ln" d="M133.8 43.5L133.8 44.5"/>
+<path class="ln" d="M138 43.1L138 44.9"/>
+<path class="ln on" d="M142.2 36.4L142.2 51.6"/>
+<path class="ln on" d="M146.4 31.9L146.4 56.1"/>
+<path class="ln on" d="M150.6 26L150.6 62"/>
+<path class="ln on" d="M154.8 29.9L154.8 58.1"/>
+<path class="ln on" d="M159 35.8L159 52.2"/>
+<path class="ln on" d="M163.2 27.3L163.2 60.7"/>
+<path class="ln on" d="M167.4 28.4L167.4 59.6"/>
+<path class="ln on" d="M171.6 29.2L171.6 58.8"/>
+<path class="ln on" d="M175.8 27.1L175.8 60.9"/>
+<path class="ln on" d="M180 28.8L180 59.2"/>
+<path class="ln on" d="M184.2 28.5L184.2 59.5"/>
+<path class="ln on" d="M188.4 33.8L188.4 54.2"/>
+<path class="ln on" d="M192.6 26.2L192.6 61.8"/>
+<path class="ln on" d="M196.8 26.5L196.8 61.5"/>
+<path class="ln on" d="M201 36.1L201 51.9"/>
+<path class="ln on" d="M205.2 29L205.2 59"/>
+<path class="ln on" d="M209.4 29.4L209.4 58.6"/>
+<path class="ln on" d="M213.6 32.5L213.6 55.5"/>
+<path class="ln on" d="M217.8 31.6L217.8 56.4"/>
+<path class="ln on" d="M222 32.1L222 55.9"/>
+<path class="ln on" d="M226.2 26.9L226.2 61.1"/>
+<path class="ln on" d="M230.4 32L230.4 56"/>
+<path class="ln on" d="M234.6 28L234.6 60"/>
+<path class="ln on" d="M238.8 33.8L238.8 54.2"/>
+<path class="ln on" d="M243 27.4L243 60.6"/>
+<path class="ln on" d="M247.2 27.2L247.2 60.8"/>
+<path class="ln on" d="M251.4 32.5L251.4 55.5"/>
+<path class="ln on" d="M255.6 31.2L255.6 56.8"/>
+<path class="ln on" d="M259.8 27L259.8 61"/>
+<path class="ln on" d="M264 29.3L264 58.7"/>
+<path class="ln on" d="M268.2 32.2L268.2 55.8"/>
+<path class="ln on" d="M272.4 35.3L272.4 52.7"/>
+<path class="ln on" d="M276.6 34.1L276.6 53.9"/>
+<path class="ln on" d="M280.8 29.6L280.8 58.4"/>
+<path class="ln on" d="M285 36L285 52"/>
+<path class="ln on" d="M289.2 27.1L289.2 60.9"/>
+<path class="ln on" d="M293.4 34.8L293.4 53.2"/>
+<path class="ln on" d="M297.6 27.1L297.6 60.9"/>
+<path class="ln on" d="M301.8 34.3L301.8 53.7"/>
+<path class="ln on" d="M306 26.5L306 61.5"/>
+<path class="ln on" d="M310.2 29.5L310.2 58.5"/>
+<path class="ln on" d="M314.4 31.9L314.4 56.1"/>
+<path class="ln on" d="M318.6 31.8L318.6 56.2"/>
+<path class="ln on" d="M322.8 30.2L322.8 57.8"/>
+<path class="ln on" d="M327 30.9L327 57.1"/>
+<path class="ln on" d="M331.2 34.3L331.2 53.7"/>
+<path class="ln on" d="M335.4 35.5L335.4 52.5"/>
+<path class="ln on" d="M339.6 31.9L339.6 56.1"/>
+<path class="ln on" d="M343.8 26.8L343.8 61.2"/>
+<path class="ln on" d="M348 30.5L348 57.5"/>
+<path class="ln on" d="M352.2 37.1L352.2 50.9"/>
+<path class="ln on" d="M356.4 28.2L356.4 59.8"/>
+<path class="ln on" d="M360.6 29.3L360.6 58.7"/>
+<path class="ln on" d="M364.8 27.1L364.8 60.9"/>
+<path class="ln on" d="M369 35.7L369 52.3"/>
+<path class="ln on" d="M373.2 29.1L373.2 58.9"/>
+<path class="ln on" d="M377.4 37.3L377.4 50.7"/>
+<path class="ln on" d="M381.6 30.2L381.6 57.8"/>
+<path class="ln on" d="M385.8 34.7L385.8 53.3"/>
+<path class="ln on" d="M390 35.3L390 52.7"/>
+<path class="ln on" d="M394.2 27.5L394.2 60.5"/>
+<path class="ln on" d="M398.4 36.7L398.4 51.3"/>
+<path class="ln" d="M402.6 42.9L402.6 45.1"/>
+<path class="ln" d="M406.8 42.6L406.8 45.4"/>
+<path class="ln" d="M411 43.2L411 44.8"/>
+<path class="ln" d="M415.2 43.3L415.2 44.7"/>
+<path class="ln" d="M419.4 42.5L419.4 45.5"/>
+<path class="ln" d="M423.6 43L423.6 45"/>
+<path class="ln" d="M427.8 42.7L427.8 45.3"/>
+<path class="ln on" d="M432 37.6L432 50.4"/>
+<path class="ln on" d="M436.2 33.7L436.2 54.3"/>
+<path class="ln on" d="M440.4 35.9L440.4 52.1"/>
+<path class="ln on" d="M444.6 29.9L444.6 58.1"/>
+<path class="ln on" d="M448.8 37L448.8 51"/>
+<path class="ln on" d="M453 26.5L453 61.5"/>
+<path class="ln on" d="M457.2 37.7L457.2 50.3"/>
+<path class="ln on" d="M461.4 29.2L461.4 58.8"/>
+<path class="ln" d="M465.6 43.5L465.6 44.5"/>
+<path class="ln" d="M469.8 43.2L469.8 44.8"/>
+<text x="10" y="88" class="sm dim">{% if page.lang == 'ko' %}1. 말하는 구간 찾기(VAD){% else %}1. find speech (VAD){% endif %}</text>
+<rect class="box on" x="20" y="98" width="90" height="18" rx="3"/>
+<rect class="box on" x="140" y="98" width="260" height="18" rx="3"/>
+<rect class="box on" x="430" y="98" width="32" height="18" rx="3"/>
+<text x="10" y="142" class="sm dim">{% if page.lang == 'ko' %}2. 30초 이내로 자르고 합치기{% else %}2. cut and merge to 30 s or less{% endif %}</text>
+<rect class="box on" x="20" y="152" width="240" height="18" rx="3"/>
+<rect class="box on" x="262" y="152" width="200" height="18" rx="3"/>
+<path class="ln hot dash" d="M261 146L261 176"/>
+<text x="10" y="196" class="sm dim">{% if page.lang == 'ko' %}3. 한꺼번에 받아쓰기{% else %}3. transcribe in a batch{% endif %}</text>
+<rect class="box" x="20" y="206" width="240" height="26" rx="6"/><text x="140" y="224" class="mid">Whisper</text>
+<rect class="box" x="262" y="206" width="200" height="26" rx="6"/><text x="362" y="224" class="mid">Whisper</text>
+<text x="10" y="258" class="sm dim">{% if page.lang == 'ko' %}4. 단어마다 시간 맞추기{% else %}4. align each word{% endif %}</text>
+<rect class="box hot" x="20" y="268" width="32" height="18" rx="3"/>
+<rect class="box hot" x="56" y="268" width="24" height="18" rx="3"/>
+<rect class="box hot" x="84" y="268" width="26" height="18" rx="3"/>
+<rect class="box hot" x="140" y="268" width="36" height="18" rx="3"/>
+<rect class="box hot" x="180" y="268" width="34" height="18" rx="3"/>
+<rect class="box hot" x="218" y="268" width="42" height="18" rx="3"/>
+<rect class="box hot" x="262" y="268" width="38" height="18" rx="3"/>
+<rect class="box hot" x="304" y="268" width="48" height="18" rx="3"/>
+<rect class="box hot" x="356" y="268" width="44" height="18" rx="3"/>
+<rect class="box hot" x="430" y="268" width="32" height="18" rx="3"/>
+</svg>
+</figure>

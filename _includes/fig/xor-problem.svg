@@ -1,0 +1,29 @@
+<figure class="fig">
+<svg viewBox="0 0 480 200" role="img" aria-label="{% if page.lang == 'ko' %}AND는 직선 하나로 나눌 수 있지만 XOR은 1인 점 둘이 대각선에 있어 직선 하나로 나눌 수 없다{% else %}AND can be split by one straight line. In XOR the two points with value 1 sit on a diagonal, so no single line can separate them{% endif %}">
+<text x="110" y="16" class="mid">{% if page.lang == 'ko' %}AND: 직선 하나로 나뉜다{% else %}AND: one line works{% endif %}</text>
+<path class="ln" d="M50 170L190 170"/>
+<path class="ln" d="M50 170L50 30"/>
+<path class="ln on" d="M100 35L185 120"/>
+<circle class="dot" cx="75" cy="145" r="9"/>
+<circle class="dot" cx="75" cy="60" r="9"/>
+<circle class="dot" cx="160" cy="145" r="9"/>
+<circle class="dot hot" cx="160" cy="60" r="9"/>
+<text x="75" y="190" class="mid sm dim">0</text>
+<text x="160" y="190" class="mid sm dim">1</text>
+<text x="40" y="150" class="end sm dim">0</text>
+<text x="40" y="65" class="end sm dim">1</text>
+<text x="360" y="16" class="mid">{% if page.lang == 'ko' %}XOR: 나눌 수 없다{% else %}XOR: no line works{% endif %}</text>
+<path class="ln" d="M300 170L440 170"/>
+<path class="ln" d="M300 170L300 30"/>
+<path class="ln dash" d="M308 78L392 162"/>
+<path class="ln dash" d="M345 40L430 125"/>
+<circle class="dot" cx="325" cy="145" r="9"/>
+<circle class="dot hot" cx="325" cy="60" r="9"/>
+<circle class="dot hot" cx="410" cy="145" r="9"/>
+<circle class="dot" cx="410" cy="60" r="9"/>
+<text x="325" y="190" class="mid sm dim">0</text>
+<text x="410" y="190" class="mid sm dim">1</text>
+<text x="290" y="150" class="end sm dim">0</text>
+<text x="290" y="65" class="end sm dim">1</text>
+</svg>
+</figure>

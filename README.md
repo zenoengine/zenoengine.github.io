@@ -56,6 +56,21 @@ ref: my-post
 {: .warning}
 ```
 
+수식은 문장 안에서도, 따로 한 줄로 쓸 때도 `$$x^2$$`처럼 `$$`로 감쌉니다.
+
+동영상은 `<video controls muted playsinline preload="metadata" width="480" height="404" src="/images/my-post/demo.mp4" aria-label="설명"></video>`처럼 넣습니다.
+
+### 직접 그린 그림
+
+`_includes/fig/`에 있는 SVG는 글에 `{% include fig/<이름>.svg %}`로 넣습니다. 화면 밝기에 따라 색이 바뀌고, 글의 언어에 맞춰 글자가 바뀝니다. 새로 그릴 때는 색을 직접 쓰지 않고 `site.css`의 `.fig` 아래에 있는 클래스를 씁니다.
+
+| 클래스 | 용도 |
+| --- | --- |
+| `box`, `box on`, `box hot` | 상자. 기본, 파란색, 강조색 |
+| `ln`, `ln on`, `ln hot`, `ln dash` | 선 |
+| `dot`, `dot on`, `dot hot` | 점과 화살촉 |
+| `mono`, `sm`, `dim`, `mid`, `end` | 글자. 고정폭, 작게, 흐리게, 가운데 맞춤, 오른쪽 맞춤 |
+
 ## 구조
 
 | 위치 | 내용 |

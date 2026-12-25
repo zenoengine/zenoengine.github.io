@@ -66,10 +66,10 @@ $$
 
 ## 세 축 구하기
 
-카메라의 위치 $$Q$$, 바라보는 곳 $$T$$, 월드의 위쪽 $$\mathbf{j} = (0, 1, 0)$$만 알면 세 축을 구할 수 있다.
+카메라의 위치 $$Q$$, 바라보는 곳 $$F$$, 월드의 위쪽 $$\mathbf{j} = (0, 1, 0)$$만 알면 세 축을 구할 수 있다.
 
 $$
-\mathbf{w} = \frac{T - Q}{\lVert T - Q \rVert}, \qquad
+\mathbf{w} = \frac{F - Q}{\lVert F - Q \rVert}, \qquad
 \mathbf{u} = \frac{\mathbf{j} \times \mathbf{w}}{\lVert \mathbf{j} \times \mathbf{w} \rVert}, \qquad
 \mathbf{v} = \mathbf{w} \times \mathbf{u}
 $$
