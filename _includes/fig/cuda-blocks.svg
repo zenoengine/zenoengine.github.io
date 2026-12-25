@@ -1,0 +1,21 @@
+<figure class="fig">
+<svg viewBox="0 0 480 136" role="img" aria-label="{% if page.lang == 'ko' %}커널을 네 블록으로 실행한 모습. 블록 번호 i마다 c[i] = a[i] + b[i]를 동시에 계산한다{% else %}A kernel launched with four blocks. Each block i computes c[i] = a[i] + b[i] at the same time{% endif %}">
+<text x="20" y="24" class="sm dim">{% if page.lang == 'ko' %}grid: 블록 4개{% else %}grid: 4 blocks{% endif %}</text>
+<rect class="box on" x="20" y="36" width="104" height="92" rx="6"/>
+<text x="72" y="60" class="mid sm">{% if page.lang == 'ko' %}블록 0{% else %}block 0{% endif %}</text>
+<text x="72" y="84" class="mid mono sm">c[0] =</text>
+<text x="72" y="106" class="mid mono sm">a[0]+b[0]</text>
+<rect class="box on" x="132" y="36" width="104" height="92" rx="6"/>
+<text x="184" y="60" class="mid sm">{% if page.lang == 'ko' %}블록 1{% else %}block 1{% endif %}</text>
+<text x="184" y="84" class="mid mono sm">c[1] =</text>
+<text x="184" y="106" class="mid mono sm">a[1]+b[1]</text>
+<rect class="box on" x="244" y="36" width="104" height="92" rx="6"/>
+<text x="296" y="60" class="mid sm">{% if page.lang == 'ko' %}블록 2{% else %}block 2{% endif %}</text>
+<text x="296" y="84" class="mid mono sm">c[2] =</text>
+<text x="296" y="106" class="mid mono sm">a[2]+b[2]</text>
+<rect class="box on" x="356" y="36" width="104" height="92" rx="6"/>
+<text x="408" y="60" class="mid sm">{% if page.lang == 'ko' %}블록 3{% else %}block 3{% endif %}</text>
+<text x="408" y="84" class="mid mono sm">c[3] =</text>
+<text x="408" y="106" class="mid mono sm">a[3]+b[3]</text>
+</svg>
+</figure>

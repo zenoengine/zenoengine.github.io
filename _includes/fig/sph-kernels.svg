@@ -1,0 +1,15 @@
+<figure class="fig">
+<svg viewBox="0 0 480 224" role="img" aria-label="{% if page.lang == 'ko' %}SPH 커널 두 개의 모양. poly6는 중심에서 완만하고 spiky는 중심에서 뾰족하다. 둘 다 거리 h에서 0이 된다{% else %}Shapes of two SPH kernels. poly6 is flat near the center, spiky has a sharp peak. Both reach 0 at distance h{% endif %}">
+<path class="ln" d="M52 196L460 196"/>
+<path class="ln" d="M52 196L52 16"/>
+<text x="52" y="216" class="mid sm dim">0</text>
+<text x="452" y="216" class="mid sm dim">h</text>
+<text x="252" y="216" class="mid sm dim">{% if page.lang == 'ko' %}입자 사이의 거리 r{% else %}distance r between particles{% endif %}</text>
+<text x="44" y="31" class="end sm dim">1</text>
+<path class="ln on" d="M52.0 26.0L62.0 26.3L72.0 27.3L82.0 28.9L92.0 31.0L102.0 33.8L112.0 37.2L122.0 41.1L132.0 45.6L142.0 50.5L152.0 55.9L162.0 61.7L172.0 67.9L182.0 74.4L192.0 81.1L202.0 88.1L212.0 95.2L222.0 102.5L232.0 109.8L242.0 117.1L252.0 124.3L262.0 131.4L272.0 138.3L282.0 145.0L292.0 151.4L302.0 157.5L312.0 163.3L322.0 168.6L332.0 173.4L342.0 177.9L352.0 181.8L362.0 185.2L372.0 188.1L382.0 190.5L392.0 192.4L402.0 193.8L412.0 194.8L422.0 195.5L432.0 195.8L442.0 196.0L452.0 196.0"/>
+<path class="ln hot" d="M52.0 26.0L62.0 38.4L72.0 50.2L82.0 61.5L92.0 72.1L102.0 82.1L112.0 91.6L122.0 100.5L132.0 109.0L142.0 116.9L152.0 124.3L162.0 131.2L172.0 137.7L182.0 143.7L192.0 149.3L202.0 154.5L212.0 159.3L222.0 163.7L232.0 167.7L242.0 171.4L252.0 174.8L262.0 177.8L272.0 180.5L282.0 182.9L292.0 185.1L302.0 187.0L312.0 188.7L322.0 190.2L332.0 191.4L342.0 192.5L352.0 193.3L362.0 194.1L372.0 194.6L382.0 195.1L392.0 195.4L402.0 195.7L412.0 195.8L422.0 195.9L432.0 196.0L442.0 196.0L452.0 196.0"/>
+<text x="215" y="72" class="on">poly6</text>
+<text x="120" y="176" class="hot">spiky</text>
+</svg>
+<figcaption class="caption">{% if page.lang == 'ko' %}비교하기 쉽게 중심의 값을 1로 맞췄다.{% else %}Scaled so that both equal 1 at the center.{% endif %}</figcaption>
+</figure>

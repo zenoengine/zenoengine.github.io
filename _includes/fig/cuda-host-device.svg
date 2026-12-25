@@ -1,0 +1,19 @@
+<figure class="fig">
+<svg viewBox="0 0 480 168" role="img" aria-label="{% if page.lang == 'ko' %}입력 데이터를 CPU 메모리에서 GPU 메모리로 복사하고, GPU에서 커널을 실행한 뒤, 결과를 다시 CPU 메모리로 복사한다{% else %}Input is copied from CPU memory to GPU memory, the kernel runs on the GPU, and the result is copied back to CPU memory{% endif %}">
+<rect class="box" x="20" y="10" width="190" height="150" rx="6"/>
+<text x="115" y="34" class="mid">Host</text>
+<rect class="box" x="40" y="50" width="150" height="36" rx="6"/><text x="115" y="73" class="mid">CPU</text>
+<rect class="box on" x="40" y="104" width="150" height="36" rx="6"/><text x="115" y="127" class="mid">{% if page.lang == 'ko' %}CPU 메모리{% else %}CPU memory{% endif %}</text>
+<rect class="box" x="270" y="10" width="190" height="150" rx="6"/>
+<text x="365" y="34" class="mid">Device</text>
+<rect class="box" x="290" y="50" width="150" height="36" rx="6"/><text x="365" y="73" class="mid">GPU</text>
+<rect class="box hot" x="290" y="104" width="150" height="36" rx="6"/><text x="365" y="127" class="mid">{% if page.lang == 'ko' %}GPU 메모리{% else %}GPU memory{% endif %}</text>
+<path class="ln on" d="M192 114L282 114"/><path class="dot on" d="M288 114L279.9 110.1L279.9 117.9Z"/>
+<path class="ln hot" d="M288 132L198 132"/><path class="dot hot" d="M192 132L200.1 135.9L200.1 128.1Z"/>
+<path class="ln" d="M192 68L282 68"/><path class="dot" d="M288 68L279.9 64.1L279.9 71.9Z"/>
+<text x="240" y="60" class="mid sm">{% if page.lang == 'ko' %}실행{% else %}launch{% endif %}</text>
+<text x="240" y="106" class="mid sm on">1</text>
+<text x="240" y="152" class="mid sm hot">3</text>
+<text x="240" y="86" class="mid sm dim">2</text>
+</svg>
+</figure>

@@ -1,0 +1,32 @@
+<figure class="fig">
+<svg viewBox="0 0 480 194" role="img" aria-label="{% if page.lang == 'ko' %}같은 트리를 방문하는 순서. BFS는 위층부터 차례로, DFS는 왼쪽 가지 끝까지 내려간 뒤 돌아온다{% else %}Visit order on the same tree. BFS goes level by level, DFS follows the left branch to the bottom before coming back{% endif %}">
+<text x="115" y="20" class="mid">{% if page.lang == 'ko' %}BFS: 가까운 층부터{% else %}BFS: level by level{% endif %}</text>
+<path class="ln" d="M115 60L65 115"/>
+<path class="ln" d="M115 60L165 115"/>
+<path class="ln" d="M65 115L35 170"/>
+<path class="ln" d="M65 115L90 170"/>
+<path class="ln" d="M165 115L140 170"/>
+<path class="ln" d="M165 115L195 170"/>
+<circle class="box on" cx="115" cy="60" r="16"/><text x="115" y="65" class="mid">1</text>
+<circle class="box on" cx="65" cy="115" r="16"/><text x="65" y="120" class="mid">2</text>
+<circle class="box on" cx="165" cy="115" r="16"/><text x="165" y="120" class="mid">3</text>
+<circle class="box" cx="35" cy="170" r="16"/><text x="35" y="175" class="mid">4</text>
+<circle class="box" cx="90" cy="170" r="16"/><text x="90" y="175" class="mid">5</text>
+<circle class="box" cx="140" cy="170" r="16"/><text x="140" y="175" class="mid">6</text>
+<circle class="box" cx="195" cy="170" r="16"/><text x="195" y="175" class="mid">7</text>
+<text x="360" y="20" class="mid">{% if page.lang == 'ko' %}DFS: 끝까지 내려간 뒤{% else %}DFS: one branch at a time{% endif %}</text>
+<path class="ln" d="M360 60L310 115"/>
+<path class="ln" d="M360 60L410 115"/>
+<path class="ln" d="M310 115L280 170"/>
+<path class="ln" d="M310 115L335 170"/>
+<path class="ln" d="M410 115L385 170"/>
+<path class="ln" d="M410 115L440 170"/>
+<circle class="box on" cx="360" cy="60" r="16"/><text x="360" y="65" class="mid">1</text>
+<circle class="box on" cx="310" cy="115" r="16"/><text x="310" y="120" class="mid">2</text>
+<circle class="box" cx="410" cy="115" r="16"/><text x="410" y="120" class="mid">5</text>
+<circle class="box on" cx="280" cy="170" r="16"/><text x="280" y="175" class="mid">3</text>
+<circle class="box" cx="335" cy="170" r="16"/><text x="335" y="175" class="mid">4</text>
+<circle class="box" cx="385" cy="170" r="16"/><text x="385" y="175" class="mid">6</text>
+<circle class="box" cx="440" cy="170" r="16"/><text x="440" y="175" class="mid">7</text>
+</svg>
+</figure>

@@ -1,0 +1,32 @@
+<figure class="fig">
+<svg viewBox="0 0 480 166" role="img" aria-label="{% if page.lang == 'ko' %}칸이 8개인 원형 큐. begin은 5번, end는 2번을 가리키고 값은 5, 6, 7, 0, 1번 칸에 있다{% else %}Circular queue with 8 slots. begin points to slot 5, end points to slot 2, and slots 5, 6, 7, 0 and 1 hold values{% endif %}">
+<rect class="box on" x="20" y="50" width="55" height="48" rx="0"/>
+<text x="47.5" y="116" class="mid sm dim">0</text>
+<text x="47.5" y="79" class="mid">5</text>
+<rect class="box on" x="75" y="50" width="55" height="48" rx="0"/>
+<text x="102.5" y="116" class="mid sm dim">1</text>
+<text x="102.5" y="79" class="mid">6</text>
+<rect class="box" x="130" y="50" width="55" height="48" rx="0"/>
+<text x="157.5" y="116" class="mid sm dim">2</text>
+<rect class="box" x="185" y="50" width="55" height="48" rx="0"/>
+<text x="212.5" y="116" class="mid sm dim">3</text>
+<rect class="box" x="240" y="50" width="55" height="48" rx="0"/>
+<text x="267.5" y="116" class="mid sm dim">4</text>
+<rect class="box on" x="295" y="50" width="55" height="48" rx="0"/>
+<text x="322.5" y="116" class="mid sm dim">5</text>
+<text x="322.5" y="79" class="mid">2</text>
+<rect class="box on" x="350" y="50" width="55" height="48" rx="0"/>
+<text x="377.5" y="116" class="mid sm dim">6</text>
+<text x="377.5" y="79" class="mid">3</text>
+<rect class="box on" x="405" y="50" width="55" height="48" rx="0"/>
+<text x="432.5" y="116" class="mid sm dim">7</text>
+<text x="432.5" y="79" class="mid">4</text>
+<text x="322.5" y="20" class="mid mono on">begin</text>
+<path class="ln on" d="M322.5 28L322.5 42"/><path class="dot on" d="M322.5 48L326.4 39.9L318.6 39.9Z"/>
+<text x="157.5" y="20" class="mid mono hot">end</text>
+<path class="ln hot" d="M157.5 28L157.5 42"/><path class="dot hot" d="M157.5 48L161.4 39.9L153.6 39.9Z"/>
+<path class="ln dash" d="M440 124v18H47v-10"/>
+<path class="ln" d="M47 134L47 127"/><path class="dot" d="M47 121L43.1 129.1L50.9 129.1Z"/>
+<text x="243" y="160" class="mid sm dim">{% if page.lang == 'ko' %}끝까지 가면 0번으로 돌아온다{% else %}past the last slot, wrap to index 0{% endif %}</text>
+</svg>
+</figure>

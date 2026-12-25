@@ -1,0 +1,22 @@
+<figure class="fig">
+<svg viewBox="0 0 480 304" role="img" aria-label="{% if page.lang == 'ko' %}Windows 메모리 할당의 층. 위에서부터 new, malloc, HeapAlloc, VirtualAlloc, 커널 메모리 관리자 순으로 아래를 호출한다{% else %}Layers of memory allocation on Windows. new calls malloc, malloc calls HeapAlloc, HeapAlloc calls VirtualAlloc, which calls the kernel memory manager{% endif %}">
+<rect class="box" x="20" y="8" width="440" height="42" rx="6"/>
+<text x="36" y="34" class="mono">new / delete</text>
+<text x="446" y="34" class="end sm dim">{% if page.lang == 'ko' %}C++ 런타임. 생성자와 소멸자까지 호출{% else %}C++ runtime. Runs constructors too{% endif %}</text>
+<path class="ln" d="M240 50L240 61"/><path class="dot" d="M240 67L243.9 58.9L236.1 58.9Z"/>
+<rect class="box" x="20" y="68" width="440" height="42" rx="6"/>
+<text x="36" y="94" class="mono">malloc / free</text>
+<text x="446" y="94" class="end sm dim">{% if page.lang == 'ko' %}C 런타임. 이식성이 있다{% else %}C runtime. Portable{% endif %}</text>
+<path class="ln" d="M240 110L240 121"/><path class="dot" d="M240 127L243.9 118.9L236.1 118.9Z"/>
+<rect class="box" x="20" y="128" width="440" height="42" rx="6"/>
+<text x="36" y="154" class="mono">HeapAlloc</text>
+<text x="446" y="154" class="end sm dim">{% if page.lang == 'ko' %}프로세스의 힙. 크기가 자유롭다{% else %}Process heaps. Any size{% endif %}</text>
+<path class="ln" d="M240 170L240 181"/><path class="dot" d="M240 187L243.9 178.9L236.1 178.9Z"/>
+<rect class="box on" x="20" y="188" width="440" height="42" rx="6"/>
+<text x="36" y="214" class="mono">VirtualAlloc</text>
+<text x="446" y="214" class="end sm dim">{% if page.lang == 'ko' %}가상 메모리. 페이지 단위로 할당{% else %}Virtual memory, in whole pages{% endif %}</text>
+<path class="ln" d="M240 230L240 241"/><path class="dot" d="M240 247L243.9 238.9L236.1 238.9Z"/>
+<path class="ln dash" d="M8 248L472 248"/>
+<rect class="box hot" x="20" y="256" width="440" height="42" rx="6"/><text x="240" y="282" class="mid">{% if page.lang == 'ko' %}커널 메모리 관리자 (직접 호출할 수 없다){% else %}Kernel memory manager (not callable directly){% endif %}</text>
+</svg>
+</figure>

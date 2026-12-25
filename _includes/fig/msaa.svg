@@ -1,0 +1,23 @@
+<figure class="fig">
+<svg viewBox="0 0 480 232" role="img" aria-label="{% if page.lang == 'ko' %}한 픽셀 안의 표본 네 개. 초과 표본화는 표본마다 색을 계산하고, 다중 표본화는 픽셀 중심에서 색을 한 번 계산해 삼각형이 덮은 표본에 나눠 준다{% else %}Four samples in one pixel. Supersampling shades every sample. Multisampling shades once at the pixel center and stores the color in the covered samples{% endif %}">
+<text x="130" y="18" class="mid">{% if page.lang == 'ko' %}초과 표본화{% else %}Supersampling{% endif %}</text>
+<rect class="box" x="50" y="32" width="160" height="160"/>
+<path class="area" d="M50 32H190L90 192H50Z"/>
+<path class="ln on" d="M190 32L90 192"/>
+<circle class="dot on" cx="110" cy="52" r="6"/>
+<circle class="dot" cx="190" cy="92" r="6"/>
+<circle class="dot on" cx="70" cy="132" r="6"/>
+<circle class="dot" cx="150" cy="172" r="6"/>
+<text x="350" y="18" class="mid">{% if page.lang == 'ko' %}다중 표본화{% else %}Multisampling{% endif %}</text>
+<rect class="box" x="270" y="32" width="160" height="160"/>
+<path class="area" d="M270 32H410L310 192H270Z"/>
+<path class="ln on" d="M410 32L310 192"/>
+<circle class="dot on" cx="330" cy="52" r="6"/>
+<circle class="dot" cx="410" cy="92" r="6"/>
+<circle class="dot on" cx="290" cy="132" r="6"/>
+<circle class="dot" cx="370" cy="172" r="6"/>
+<path class="ln hot" d="M344 112h12M350 106v12"/>
+<text x="130" y="216" class="mid sm dim">{% if page.lang == 'ko' %}덮인 표본마다 색 계산{% else %}shades each covered sample{% endif %}</text>
+<text x="350" y="216" class="mid sm dim">{% if page.lang == 'ko' %}중심(+)에서 한 번만 계산{% else %}shades once, at the center (+){% endif %}</text>
+</svg>
+</figure>

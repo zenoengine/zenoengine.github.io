@@ -1,0 +1,25 @@
+<figure class="fig">
+<svg viewBox="0 0 480 240" role="img" aria-label="{% if page.lang == 'ko' %}위는 데이터와 다음 노드 포인터를 담은 연결 리스트, 아래는 왼쪽과 오른쪽 포인터를 담은 이진 트리{% else %}Top: a linked list whose nodes hold data and a next pointer. Bottom: a binary tree whose nodes hold left and right pointers{% endif %}">
+<rect class="box" x="20" y="16" width="50" height="40" rx="0"/>
+<text x="45" y="41" class="mid mono">7</text>
+<rect class="box on" x="70" y="16" width="50" height="40" rx="0"/>
+<text x="95" y="41" class="mid mono sm">next</text>
+<path class="ln" d="M120 36L169 36"/><path class="dot" d="M175 36L166.9 32.1L166.9 39.9Z"/>
+<rect class="box" x="175" y="16" width="50" height="40" rx="0"/>
+<text x="200" y="41" class="mid mono">3</text>
+<rect class="box on" x="225" y="16" width="50" height="40" rx="0"/>
+<text x="250" y="41" class="mid mono sm">next</text>
+<path class="ln" d="M275 36L324 36"/><path class="dot" d="M330 36L321.9 32.1L321.9 39.9Z"/>
+<rect class="box" x="330" y="16" width="50" height="40" rx="0"/>
+<text x="355" y="41" class="mid mono">10</text>
+<rect class="box on" x="380" y="16" width="50" height="40" rx="0"/>
+<text x="405" y="41" class="mid mono sm">0</text>
+<text x="20" y="76" class="mono sm dim">+0</text>
+<text x="70" y="76" class="mono sm dim">+4</text>
+<rect class="box on" x="167" y="106" width="54" height="38" rx="0"/><text x="194" y="130" class="mid mono sm">left</text><rect class="box" x="221" y="106" width="38" height="38" rx="0"/><text x="240" y="130" class="mid mono">8</text><rect class="box on" x="259" y="106" width="54" height="38" rx="0"/><text x="286" y="130" class="mid mono sm">right</text>
+<rect class="box on" x="50" y="190" width="54" height="38" rx="0"/><text x="77" y="214" class="mid mono sm">0</text><rect class="box" x="104" y="190" width="38" height="38" rx="0"/><text x="123" y="214" class="mid mono">3</text><rect class="box on" x="142" y="190" width="54" height="38" rx="0"/><text x="169" y="214" class="mid mono sm">0</text>
+<rect class="box on" x="284" y="190" width="54" height="38" rx="0"/><text x="311" y="214" class="mid mono sm">0</text><rect class="box" x="338" y="190" width="38" height="38" rx="0"/><text x="357" y="214" class="mid mono">10</text><rect class="box on" x="376" y="190" width="54" height="38" rx="0"/><text x="403" y="214" class="mid mono sm">0</text>
+<path class="ln" d="M194 144L134.9 185.5"/><path class="dot" d="M130 189L138.9 187.5L134.4 181.1Z"/>
+<path class="ln" d="M286 144L345.1 185.5"/><path class="dot" d="M350 189L345.6 181.1L341.1 187.5Z"/>
+</svg>
+</figure>

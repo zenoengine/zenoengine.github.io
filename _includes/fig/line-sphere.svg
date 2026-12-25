@@ -1,0 +1,18 @@
+<figure class="fig">
+<svg viewBox="0 0 480 190" role="img" aria-label="{% if page.lang == 'ko' %}점 o에서 방향 d로 뻗은 직선이 중심 c, 반지름 r인 구와 t1, t2 두 점에서 만난다{% else %}A line from point o in direction d crosses a sphere with center c and radius r at t1 and t2{% endif %}">
+<circle class="box on" cx="250" cy="110" r="70"/>
+<path class="ln" d="M40 75L454 75"/><path class="dot" d="M460 75L451.9 71.1L451.9 78.9Z"/>
+<circle class="dot" cx="40" cy="75" r="5"/>
+<text x="40" y="63" class="mid">o</text>
+<text x="110" y="65" class="mid">d</text>
+<circle class="dot" cx="250" cy="110" r="4"/>
+<text x="262" y="126">c</text>
+<path class="ln dash" d="M250 110L293.513 164.833"/>
+<text x="286" y="140">r</text>
+<circle class="dot hot" cx="189.378" cy="75" r="6"/>
+<circle class="dot hot" cx="310.622" cy="75" r="6"/>
+<text x="183.378" y="63" class="end hot">t₁</text>
+<text x="316.622" y="63" class="hot">t₂</text>
+<path class="ln dash" d="M250 75L250 110"/>
+</svg>
+</figure>

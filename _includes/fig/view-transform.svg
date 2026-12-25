@@ -1,0 +1,29 @@
+<figure class="fig">
+<svg viewBox="0 0 480 226" role="img" aria-label="{% if page.lang == 'ko' %}위에서 내려다본 뷰 변환. 월드 공간에서 Q에 있던 카메라가 뷰 공간에서는 원점으로 오고, 바라보는 방향 w가 앞쪽 축이 된다{% else %}View transform seen from above. The camera at Q in world space moves to the origin in view space, and its viewing direction w becomes the forward axis{% endif %}">
+<text x="120" y="18" class="mid">{% if page.lang == 'ko' %}월드 공간{% else %}World space{% endif %}</text>
+<text x="370" y="18" class="mid">{% if page.lang == 'ko' %}뷰 공간{% else %}View space{% endif %}</text>
+<path class="ln" d="M20 200L224 200"/><path class="dot" d="M230 200L221.9 196.1L221.9 203.9Z"/>
+<path class="ln" d="M30 210L30 40"/><path class="dot" d="M30 34L26.1 42.1L33.9 42.1Z"/>
+<text x="226" y="218" class="sm dim">X</text>
+<text x="14" y="44" class="sm dim">Z</text>
+<circle class="dot on" cx="80" cy="160" r="6"/>
+<text x="80" y="182" class="mid on">Q</text>
+<path class="ln on" d="M80 160L117.8 122.2"/><path class="dot on" d="M122 118L113.5 121.0L119.0 126.5Z"/>
+<text x="104" y="152" class="on">w</text>
+<path class="ln hot" d="M80 160L110.8 190.8"/><path class="dot hot" d="M115 195L112.0 186.5L106.5 192.0Z"/>
+<text x="122" y="186" class="hot">u</text>
+<circle class="dot" cx="185" cy="55" r="6"/>
+<text x="196" y="50" class="sm">{% if page.lang == 'ko' %}대상{% else %}target{% endif %}</text>
+<path class="ln dash" d="M126 114L181 59"/>
+<path class="ln" d="M244 110h26M262 103l9 7l-9 7"/>
+<text x="257" y="96" class="mid">V</text>
+<path class="ln hot" d="M290 200L454 200"/><path class="dot hot" d="M460 200L451.9 196.1L451.9 203.9Z"/>
+<path class="ln on" d="M370 210L370 40"/><path class="dot on" d="M370 34L366.1 42.1L373.9 42.1Z"/>
+<text x="456" y="218" class="hot">u</text>
+<text x="352" y="44" class="on">w</text>
+<circle class="dot on" cx="370" cy="200" r="6"/>
+<text x="386" y="190" class="on">Q</text>
+<circle class="dot" cx="370" cy="60" r="6"/>
+<text x="382" y="65" class="sm">{% if page.lang == 'ko' %}대상{% else %}target{% endif %}</text>
+</svg>
+</figure>

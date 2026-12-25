@@ -1,0 +1,20 @@
+<figure class="fig">
+<svg viewBox="0 0 480 246" role="img" aria-label="{% if page.lang == 'ko' %}교환 사슬. Present를 부를 때마다 전면 버퍼와 후면 버퍼가 역할을 바꾼다{% else %}Swap chain. The front and back buffers trade roles every time Present is called{% endif %}">
+<text x="150" y="16" class="mid sm">{% if page.lang == 'ko' %}전면 버퍼{% else %}Front buffer{% endif %}</text>
+<text x="290" y="16" class="mid sm">{% if page.lang == 'ko' %}후면 버퍼{% else %}Back buffer{% endif %}</text>
+<text x="20" y="62" class="dim sm">{% if page.lang == 'ko' %}프레임 1{% else %}Frame 1{% endif %}</text>
+<rect class="box on" x="90" y="28" width="120" height="56" rx="6"/><text x="150" y="61" class="mid">{% if page.lang == 'ko' %}버퍼 A{% else %}Buffer A{% endif %}</text>
+<rect class="box" x="230" y="28" width="120" height="56" rx="6"/><text x="290" y="61" class="mid">{% if page.lang == 'ko' %}버퍼 B{% else %}Buffer B{% endif %}</text>
+<path class="ln on" d="M150 84L150 110"/><path class="dot on" d="M150 116L153.9 107.9L146.1 107.9Z"/>
+<text x="162" y="108" class="sm on">{% if page.lang == 'ko' %}화면에 표시{% else %}on screen{% endif %}</text>
+<text x="290" y="108" class="sm mid dim">{% if page.lang == 'ko' %}다음 장면을 그린다{% else %}being drawn{% endif %}</text>
+<text x="398" y="122" class="mono sm">Present()</text>
+<path class="ln hot" d="M366 58C396 80 396 158 366 178"/>
+<text x="20" y="184" class="dim sm">{% if page.lang == 'ko' %}프레임 2{% else %}Frame 2{% endif %}</text>
+<rect class="box on" x="90" y="150" width="120" height="56" rx="6"/><text x="150" y="183" class="mid">{% if page.lang == 'ko' %}버퍼 B{% else %}Buffer B{% endif %}</text>
+<rect class="box" x="230" y="150" width="120" height="56" rx="6"/><text x="290" y="183" class="mid">{% if page.lang == 'ko' %}버퍼 A{% else %}Buffer A{% endif %}</text>
+<path class="ln on" d="M150 206L150 232"/><path class="dot on" d="M150 238L153.9 229.9L146.1 229.9Z"/>
+<text x="162" y="230" class="sm on">{% if page.lang == 'ko' %}화면에 표시{% else %}on screen{% endif %}</text>
+<text x="290" y="230" class="sm mid dim">{% if page.lang == 'ko' %}다음 장면을 그린다{% else %}being drawn{% endif %}</text>
+</svg>
+</figure>

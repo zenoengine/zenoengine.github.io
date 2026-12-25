@@ -54,7 +54,7 @@ db.createUser({
 })
 ```
 
-역할(role)은 권한 묶음입니다. 쓸 수 있는 역할은 `show roles`로 봅니다. 자주 쓰는 것은 읽기만 하는 `read`, 읽고 쓰는 `readWrite`, 모든 권한을 가진 `dbOwner`입니다. 애플리케이션에는 `readWrite`면 충분합니다.
+역할(role)은 권한 묶음입니다. 쓸 수 있는 역할은 `show roles`로 봅니다. 자주 쓰는 것은 읽기만 하는 `read`, 읽고 쓰는 `readWrite`, 그 데이터베이스의 모든 권한을 가진 `dbOwner`입니다. 애플리케이션에는 `readWrite`면 충분합니다.
 
 > 사용자를 만들어도 **인증은 기본으로 꺼져 있습니다**. `mongod.conf`의 `security.authorization`을 `enabled`로 바꾸거나 `mongod --auth`로 실행해야 로그인하지 않은 접속을 막을 수 있습니다. 외부에 열린 서버라면 꼭 켜야 합니다.
 {: .warning}
